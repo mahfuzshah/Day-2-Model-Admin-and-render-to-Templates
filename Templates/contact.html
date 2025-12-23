@@ -1,0 +1,24 @@
+{% include 'part/header.html' %}
+<div class="container">
+  {% include 'part/nav.html' %}
+
+  <h2>Add Contact Details</h2>
+
+  <form action="/action_page.php">
+    <label for="fname">Add Name</label>
+    <input type="text" id="fname" name="firstname" placeholder="Enter Name" />
+
+    <label for="lname">Add Email</label>
+    <input type="text" id="lname" name="email" placeholder="Enater Email" />
+
+    <label for="lname">Add Phone</label>
+    <input type="text" id="lname" name="phone" placeholder="Enater Phone" />
+
+    <label for="lname">Add Description</label>
+    <input type="text" id="lname" name="subject" placeholder="Enater Description" />
+
+    <input type="submit" value="Submit" />
+  </form>
+
+  {% include 'part/footer.html' %}
+</div>
